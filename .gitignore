@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Environment variables & secrets (CRITICAL: Never commit these!)
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Samples and temporary artifacts
+*.log
+
+# Assessment files (Assignment explicitly specifies not to commit assessment docs)
+JoveoAssmt.pdf
+JoveoMD.md
+JO1.png
+JO2.png
+JO3.png
+JO4.png
