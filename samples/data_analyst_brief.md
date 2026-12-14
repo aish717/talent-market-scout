@@ -1,11 +1,11 @@
 # Talent Market Brief: Data Analyst (Texas)
 
 ## Summary
-Active market demand for Data Analyst in Texas with active hiring from companies such as MP Materials, Meta Platforms, Inc. , Insight Global, Agile Global Solutions, Inc, Ledgent Technology.
+Active market demand for Data Analyst in Texas with active hiring from companies such as CIS Technologies Inc., Motion Recruitment Partners, LLC, GovCIO, MP Materials, Vistra Corp.
 
 ## Insights & Findings
-- **Demand & Volume:** Observed 50 postings in current batch with active hiring from MP Materials, Meta Platforms, Inc. , Insight Global, Agile Global Solutions, Inc, Ledgent Technology. (Confidence: High, Postings Analysed: 50)
-- **Top Hiring Employers:** MP Materials, Meta Platforms, Inc. , Insight Global, Agile Global Solutions, Inc, Ledgent Technology, MANPOWERGROUP, Stellent IT LLC, TechniPros, LLC
+- **Demand & Volume:** Observed 50 postings in current batch with active hiring from CIS Technologies Inc., Motion Recruitment Partners, LLC, GovCIO, MP Materials, Vistra Corp. (Confidence: High, Postings Analysed: 50)
+- **Top Hiring Employers:** CIS Technologies Inc., Motion Recruitment Partners, LLC, GovCIO, MP Materials, Vistra Corp, MSR-FSR, HR Pundits, Insight Global
 - **Compensation:** Median salary competitive; standard disclosure rates. (Confidence: Medium)
 - **Skills:** Top requested skills include Python, SQL, and System Design. (Confidence: High)
 
