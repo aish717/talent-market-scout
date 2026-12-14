@@ -36,5 +36,5 @@ python app.py --role "Engineer" --location "Texas"
 
 ## Deliverables included
 - `src/` (Modular graph nodes, tools, and schema definitions)
-- `samples/` (Required sample run outputs: [Clear Run](samples/data_analyst_brief.md), [Ambiguous Run](samples/engineer_brief.md))
+- `samples/` (Required sample run outputs: [Clear Run JSON](samples/clear_run_results.json) / [Markdown](samples/clear_run_results.md), [Ambiguous Run JSON](samples/ambiguous_run_clarification.json) / [Markdown](samples/ambiguous_run_clarification.md))
 - `writeup.md` (Architecture analysis: [View Write-up](writeup.md))
